@@ -10,3 +10,19 @@ function getComputerChoice() {
     }
 }
 console.log(getComputerChoice());
+
+function getHumanChoice() {
+    const choice = prompt("Rock, Paper or Scissors?", " ").trim().toLowerCase();
+    
+    if (choice == "scissors") {
+        return "Scissors";
+    }   else if (choice == "rock") {
+        return "Rock";
+    }    else if (choice == "paper") {
+         return "Paper";
+    }   else {
+        return "Incorrect Parameter";
+    }
+        
+}
+console.log(getHumanChoice());
